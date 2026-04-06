@@ -1,0 +1,9 @@
+line-length = 88
+
+[lint]
+select = ["E", "F", "W", "I"]
+
+[lint.per-file-ignores]
+"migrations/**/*.py" = ["E402", "F403", "I001", "E501"]
+"src/utils/*.py" = ["E402"]
+"tests/load/*.py" = ["E402"]
